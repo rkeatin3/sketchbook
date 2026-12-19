@@ -37,7 +37,7 @@ the column and `support_test.cpp` together.
 
 | Feature | Toolchain | Article | Used in |
 |---|---|---|---|
-| Concepts and `requires` clauses | both | | |
+| Concepts and `requires` clauses | both | | [`Gaussian`](https://github.com/rkeatin3/sketchbook/blob/main/src/math/probability/gaussian.hpp) |
 | Abbreviated function templates (`auto` parameters) | both | | |
 | Three-way comparison (`<=>`) and defaulted `==` | both | | |
 | Designated initializers | both | | |
@@ -47,9 +47,9 @@ the column and `support_test.cpp` together.
 | `[[likely]]`, `[[unlikely]]`, `[[no_unique_address]]` | both | | |
 | Coroutines (language support) | both | | |
 | Ranges and views | both | | |
-| `std::span` | both | | |
-| `std::format` | both | | |
-| `std::numbers` (`pi`, `e`, …) | both | | |
+| `std::span` | both | | [`Gaussian`](https://github.com/rkeatin3/sketchbook/blob/main/src/math/probability/gaussian.hpp) |
+| `std::format` | both | | [`Gaussian`](https://github.com/rkeatin3/sketchbook/blob/main/src/math/probability/gaussian.hpp) |
+| `std::numbers` (`pi`, `e`, …) | both | | [`Gaussian`](https://github.com/rkeatin3/sketchbook/blob/main/src/math/probability/gaussian.hpp) |
 | `std::jthread` and stop tokens | both | | |
 | `std::source_location` | both | | |
 | `std::bit_cast` | both | | |
