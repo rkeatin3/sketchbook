@@ -11,9 +11,9 @@ derivations and the code are left to be worked out.
 A fixed-dimension multivariate Gaussian type that the simulator, the Kalman
 filters, gating, and the evaluation metrics can all share, built on a small
 set of foundations: discrete distributions for the histogram filter,
-expectation, and the moments of random vectors. Each topic below gets an article and its own
-tests. Where a topic can be checked in code, it is, so that little ends up as
-pure concept pages.
+expectation, and the moments of random vectors. Each topic below gets an
+article and its own tests. Where a topic can be checked in code, it is, so
+that little ends up as pure concept pages.
 
 ## Decisions so far
 
@@ -25,7 +25,7 @@ pure concept pages.
 - **Covariances are symmetric positive semidefinite.** Singular
   (rank-deficient) covariances are valid, so every operation either works for
   them or handles the rank deficiency explicitly. Each article's
-Implementation section records which.
+  Implementation section records which.
 - **Validate the invariant.** Check it on construction, and again after every
   operation that produces a new covariance.
 - **No caching** of factorizations for now.
