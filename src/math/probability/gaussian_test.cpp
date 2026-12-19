@@ -58,6 +58,22 @@ TEST(GaussianSample, SampleNReturnsRequestedCount) {
   EXPECT_TRUE(gaussian.SampleN(rng, 0).empty());
 }
 
+// Sample and SampleN draw the same way: from the same generator state, one
+// call to Sample gives the first of SampleN's draws.
+TEST(GaussianSample, SampleMatchesFirstOfSampleN) {
+  Gaussian2::Mat covariance;
+  covariance << 2.0, 0.6, 0.6, 1.0;
+  const Gaussian2 gaussian(Gaussian2::Vec{1.0, -2.0}, covariance);
+  std::mt19937_64 rng_single(7);
+  std::mt19937_64 rng_batch(7);
+
+  const Gaussian2::Vec single = gaussian.Sample(rng_single);
+  const std::vector<Gaussian2::Vec> batch = gaussian.SampleN(rng_batch, 1);
+
+  ASSERT_EQ(batch.size(), 1U);
+  EXPECT_TRUE(single.isApprox(batch.front(), kTolerance)) << single << "\n" << batch.front();
+}
+
 // A covariance that isn't positive definite is rejected at construction.
 TEST(GaussianConstruction, RejectsInvalidCovariance) {
   Gaussian2::Mat indefinite;
