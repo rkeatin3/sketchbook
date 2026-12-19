@@ -42,6 +42,13 @@ docs = [
   "sphinx-exercise==1.2.2",
   "sphinx-togglebutton==0.4.5",
   "sphinx-autobuild==2025.8.25",
+  # Markdown formatter (config in .mdformat.toml). Its plugins are pinned too,
+  # since they decide the output.
+  "mdformat==1.0.0",
+  "mdformat-myst==0.3.0",
+  "mdformat-gfm==1.0.0",
+  "mdformat-footnote==0.1.3",
+  "mdformat-front-matters==2.2.0",
 ]
 
 # Anki package builder (tools/flashcards.py). Install with

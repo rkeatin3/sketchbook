@@ -1,0 +1,14 @@
+# Markdown formatting, applied on save (.vscode/settings.json), by pre-commit,
+# and checked in CI. Directives use backtick fences, which mdformat leaves
+# untouched; MyST's colon fences would be rewrapped as paragraph text.
+wrap = 80
+end_of_line = "lf"
+exclude = [
+  "library/**",
+  "docs/_build/**",
+  "bazel-*/**",
+  ".pytest_cache/**",
+]
+
+[plugin.tables]
+compact_tables = true

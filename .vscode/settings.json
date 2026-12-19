@@ -66,6 +66,12 @@
         "match": "(BUILD\\.bazel|MODULE\\.bazel|\\.bzl)$",
         "cmd": "bazel run //tools:refresh_compile_commands",
         "isAsync": true
+      },
+      // Formats Markdown with mdformat (.mdformat.toml) after each save. Needs
+      // mdformat on PATH: `pip install --group docs`.
+      {
+        "match": "\\.md$",
+        "cmd": "mdformat ${file}"
       }
     ]
   }
