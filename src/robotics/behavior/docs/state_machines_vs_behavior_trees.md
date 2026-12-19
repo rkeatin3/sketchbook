@@ -1,9 +1,10 @@
 (state-machines-vs-behavior-trees)=
+
 # State machines vs. behavior trees
 
-The same toy problems implemented on a flat state machine, a hierarchical
-state machine, and a behavior tree, and what the comparison shows about when
-to use each.
+The same toy problems implemented on a flat state machine, a hierarchical state
+machine, and a behavior tree, and what the comparison shows about when to use
+each.
 
 ## Intuition
 
@@ -26,8 +27,8 @@ _To work out, from the implementations:_
 - Expressiveness: what {cite:t}`colledanchise2018` claim about how behavior
   trees relate to state machines and other structures (§2.1–2.2, Ch. 6), and
   under what assumptions.
-- Adding a behavior: what changes in each implementation when a new task
-  or a new interrupt is added?
+- Adding a behavior: what changes in each implementation when a new task or a
+  new interrupt is added?
 - Reactivity: how each handles the low-battery interrupt.
 - History: how each resumes what it was doing after the recharge.
 - Retries and fallback: how each handles "give up after three tries".
@@ -38,14 +39,14 @@ _To work out, from the implementations:_
 
 ## Implementation
 
-The comparison's evidence, in `examples/`: each toy problem's world library,
-and one example target per toy problem and structure.
+The comparison's evidence, in `examples/`: each toy problem's world library, and
+one example target per toy problem and structure.
 
 ## Examples
 
 - {cite:t}`colledanchise2018`, Ch. 2: behavior trees compared with state
-  machines, subsumption, and decision trees, with advantages and
-  disadvantages (§2.6).
+  machines, subsumption, and decision trees, with advantages and disadvantages
+  (§2.6).
 
 ## Exercises
 
@@ -54,7 +55,7 @@ and one example target per toy problem and structure.
 
 1. _Coding:_ Add a new interrupt to the toy problem (an obstacle, a call for
    help) in all three implementations, and record what changed in each.
-2. _Coding:_ Implement the contrast problem on all three structures.
+1. _Coding:_ Implement the contrast problem on all three structures.
 
 ## See also
 
@@ -64,6 +65,5 @@ and one example target per toy problem and structure.
 
 ## References
 
-- {cite:t}`colledanchise2018`, Ch. 2 and 6: the comparison, informal and
-  formal.
+- {cite:t}`colledanchise2018`, Ch. 2 and 6: the comparison, informal and formal.
 - {cite:t}`iovino2022`: where behavior trees are used in practice, and why.

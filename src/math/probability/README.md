@@ -1,10 +1,10 @@
 (module-probability)=
+
 # Probability
 
-Probability tools shared across the estimation modules: discrete
-distributions and Bayes' rule, moments and their estimates, and the
-multivariate Gaussian (sampling, densities, Mahalanobis distance, and
-transforms).
+Probability tools shared across the estimation modules: discrete distributions
+and Bayes' rule, moments and their estimates, and the multivariate Gaussian
+(sampling, densities, Mahalanobis distance, and transforms).
 
 **Status:** not started ·
 [source](https://github.com/rkeatin3/sketchbook/tree/main/src/math/probability)
@@ -25,8 +25,9 @@ them.
 ## Articles
 
 ```{toctree}
-:maxdepth: 1
-
+---
+maxdepth: 1
+---
 docs/plan
 docs/discrete_distribution
 docs/bayes_rule

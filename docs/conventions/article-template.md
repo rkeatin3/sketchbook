@@ -4,8 +4,7 @@ Every article covers one concept and uses these sections in this order. Leave
 out a section only if it truly doesn't apply. "See also" and "References" are
 never optional.
 
-Copy the block below to start a new article. File it according to
-{doc}`index`.
+Copy the block below to start a new article. File it according to {doc}`index`.
 
 ````markdown
 (topic-label)=
@@ -67,18 +66,18 @@ in a `solution` block right after its exercise, collapsed with
 `:class: dropdown`. Keep the heading, even if empty, until the article is
 finished.
 
-:::{exercise} HW 1 §2.A
+```{exercise} HW 1 §2.A
 :label: topic-label-ex-short-name
 :nonumber:
 
-ROB 530 [Homework 1][hw1], §2.A: what the problem asks, in a few words.
-:::
+ROB 530 [Homework 1](https://github.com/UMich-CURLY-teaching/UMich-ROB-530-public/blob/main/homework/homework-01/NA568_HW1_W22.pdf), §2.A: what the problem asks, in a few words.
+```
 
-:::{solution} topic-label-ex-short-name
+```{solution} topic-label-ex-short-name
 :class: dropdown
 
 The worked solution.
-:::
+```
 
 ## See also
 
@@ -88,7 +87,6 @@ The worked solution.
 
 {cite}`key` for specific claims. Books and papers go in `docs/references.bib`.
 
-[hw1]: https://github.com/UMich-CURLY-teaching/UMich-ROB-530-public/blob/main/homework/homework-01/NA568_HW1_W22.pdf
 ````
 
 ## Writing rules
@@ -99,8 +97,11 @@ The worked solution.
   terms to the {doc}`/docs/glossary`.
 - **Link generously.** Every concept mentioned that has an article gets a link,
   in the text where it appears and in "See also".
+- **Directives use backtick fences** (```` ```{exercise} ````), and links inside
+  them are inline: a directive's body is parsed on its own, so it can't see
+  reference-style link definitions elsewhere in the file.
 - **Write it to be read later.** Say why each step holds, not only what the step
   is.
-- **Structural topics** (a state machine, a behavior tree) have a model to
-  work out rather than equations to derive. Their articles title the
-  Derivation section "Model" and leave out "Numerical considerations".
+- **Structural topics** (a state machine, a behavior tree) have a model to work
+  out rather than equations to derive. Their articles title the Derivation
+  section "Model" and leave out "Numerical considerations".

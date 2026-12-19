@@ -1,4 +1,5 @@
 (module-lie-groups)=
+
 # Lie Groups
 
 Lie groups and Lie algebras: SO(3), SE(3), and rigid body kinematics.
@@ -21,7 +22,9 @@ _The planned articles, in the order they build on each other._
 ## Articles
 
 ```{toctree}
-:maxdepth: 1
+---
+maxdepth: 1
+---
 ```
 
 ## Related modules

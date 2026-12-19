@@ -1,7 +1,9 @@
 (module-containers)=
+
 # Containers
 
-Data structures implemented from scratch: what the standard library provides, what it doesn't, and the invariants that make each one correct.
+Data structures implemented from scratch: what the standard library provides,
+what it doesn't, and the invariants that make each one correct.
 
 **Status:** not started ·
 [source](https://github.com/rkeatin3/sketchbook/tree/main/src/utilities/containers)
@@ -16,17 +18,21 @@ _Language features and other modules this builds on._
 
 ## Roadmap
 
-- A fixed-capacity ring buffer, single-threaded and then lock-free single-producer/single-consumer
+- A fixed-capacity ring buffer, single-threaded and then lock-free
+  single-producer/single-consumer
 
 ## Articles
 
 ```{toctree}
-:maxdepth: 1
+---
+maxdepth: 1
+---
 ```
 
 ## Where it's used
 
-Measurement histories, fixed-lag windows, and sensor queues in the {doc}`tracker </src/robotics/tracking/README>`.
+Measurement histories, fixed-lag windows, and sensor queues in the
+{doc}`tracker </src/robotics/tracking/README>`.
 
 ## References
 

@@ -1,4 +1,5 @@
 (monte-carlo-propagation)=
+
 # Monte Carlo propagation
 
 Estimating the distribution of $g(x)$ for a nonlinear $g$ by pushing samples
@@ -20,8 +21,8 @@ _To prove:_
   the sample count grows (cite the law of large numbers), and the moment
   conditions on $g(x)$ that this needs.
 - How fast they converge, under the same conditions.
-- What the fitted Gaussian captures about the distribution of $g(x)$, and
-  what it doesn't.
+- What the fitted Gaussian captures about the distribution of $g(x)$, and what
+  it doesn't.
 
 ## Numerical considerations
 
@@ -32,8 +33,8 @@ Questions to settle:
 - How many samples does it take for the fitted mean and covariance to settle,
   and how would a test decide that?
 - Polar to Cartesian (the "banana") is the running example. It becomes the
-  reference that linearization and the unscented transform are tested against
-  in phase 3, so what does it need to expose for that?
+  reference that linearization and the unscented transform are tested against in
+  phase 3, so what does it need to expose for that?
 
 ## Examples
 
