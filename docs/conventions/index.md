@@ -4,8 +4,9 @@ How this wiki is written and linked. The goal is that any article, read years
 later, is unambiguous on its own and connected to everything it depends on.
 
 ```{toctree}
-:maxdepth: 1
-
+---
+maxdepth: 1
+---
 notation
 article-template
 cpp-article-template
@@ -18,7 +19,7 @@ the wiki configuration and pages that don't belong to any one module. Each
 module's own `docs/` holds that module's articles.
 
 | Page | Location |
-|---|---|
+| -- | -- |
 | Module hub | `src/<area>/<module>/README.md` |
 | Article about a module's code | `src/<area>/<module>/docs/<topic>.md` |
 | Article with no code | `docs/concepts/<topic>.md` |
@@ -46,7 +47,7 @@ within a module.
 Other references:
 
 | Target | Syntax |
-|---|---|
+| -- | -- |
 | Section label | `` {ref}`label` `` |
 | Numbered equation | `` {eq}`label` `` (define with `$$ ... $$ (label)`) |
 | Glossary term | `` {term}`Innovation` `` |
@@ -98,6 +99,10 @@ theorems, proofs, and algorithms use the `sphinx-proof` directives
 (`{prf:definition}`, `{prf:theorem}`, `{prf:proof}`, `{prf:algorithm}`), each
 with a `:label:` so it can be referenced.
 
+Directives use backtick fences. To put a fenced block inside one, give the outer
+fence more backticks than the inner. Links inside a directive are inline, since
+its body can't see reference-style link definitions elsewhere in the file.
+
 ## Building locally
 
 See the Development section of the
@@ -106,4 +111,5 @@ preview. CI runs the strict build:
 
 ```bash
 sphinx-build -c docs -W --keep-going . docs/_build/html
+mdformat --check .      # Markdown formatting (.mdformat.toml); drop --check to fix
 ```

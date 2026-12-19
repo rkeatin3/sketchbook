@@ -1,9 +1,10 @@
 (multivariate-gaussian)=
+
 # Multivariate Gaussian
 
 The multivariate normal distribution $\mathcal{N}(x;\, \mu, \Sigma)$: its
-definition, the ways to parameterize it, how to evaluate its density
-accurately, and how the `Gaussian` class represents it.
+definition, the ways to parameterize it, how to evaluate its density accurately,
+and how the `Gaussian` class represents it.
 
 ## Intuition
 
@@ -18,9 +19,9 @@ accurately, and how the `Gaussian` class represents it.
 
 _To prove:_
 
-- First, a choice: which of the standard definitions of a Gaussian random
-  vector to start from, and what each makes easy or hard (closure under
-  affine maps in {ref}`gaussian-affine-transform`, and singular $\Sigma$).
+- First, a choice: which of the standard definitions of a Gaussian random vector
+  to start from, and what each makes easy or hard (closure under affine maps in
+  {ref}`gaussian-affine-transform`, and singular $\Sigma$).
 - The density integrates to 1: where the normalizing constant comes from.
 - The parameters are the moments: the mean and covariance of
   $x \sim \mathcal{N}(\mu, \Sigma)$ are $\mu$ and $\Sigma$.
@@ -28,8 +29,8 @@ _To prove:_
   counterexample: two variables that are each Gaussian and uncorrelated, but
   dependent.
 - Why $\Sigma$ must be symmetric positive semidefinite, and what happens to the
-  density when it's singular. Where does a Gaussian with singular $\Sigma$
-  live, and how can it be described without a density?
+  density when it's singular. Where does a Gaussian with singular $\Sigma$ live,
+  and how can it be described without a density?
 - The log-density, and why evaluate it instead of the density.
 - The log-determinant from a Cholesky factor of $\Sigma$.
 - The quadratic form $(x - \mu)^\top \Sigma^{-1} (x - \mu)$ without forming
@@ -49,9 +50,9 @@ Questions to settle, first for validating $\Sigma$:
   Cholesky (`LLT`), `LDLT`, or the smallest eigenvalue?
 - `Eigen::LLT` reads only the lower triangle. What does that mean for a
   nonsymmetric input?
-- Every operation that produces a new covariance re-checks it. Where does
-  that check live so it's hard to forget? A free function the constructor
-  calls, so the filters can reuse it after an update?
+- Every operation that produces a new covariance re-checks it. Where does that
+  check live so it's hard to forget? A free function the constructor calls, so
+  the filters can reuse it after an update?
 - Report failures with an exception, an assert, or `std::expected`?
 
 Then for the density:
@@ -65,30 +66,33 @@ Then for the density:
 
 ## Exercises
 
-:::{exercise} Note 1, Problem 2
-:label: multivariate-gaussian-ex-note1-p2
-:nonumber:
-
-ROB 530 [lecture note 1][note1], Problem 2: uncorrelated jointly Gaussian
+```{exercise} Note 1, Problem 2
+---
+label: multivariate-gaussian-ex-note1-p2
+nonumber:
+---
+ROB 530 [lecture note 1](https://github.com/UMich-CURLY-teaching/UMich-ROB-530-public/blob/main/lecture-notes/01_Probability.pdf), Problem 2: uncorrelated jointly Gaussian
 vectors are independent.
-:::
+```
 
-:::{exercise} HW 1 §5
-:label: multivariate-gaussian-ex-hw1-5
-:nonumber:
-
-ROB 530 [Homework 1][hw1], §5: which matrices have a unique Cholesky
+```{exercise} HW 1 §5
+---
+label: multivariate-gaussian-ex-hw1-5
+nonumber:
+---
+ROB 530 [Homework 1](https://github.com/UMich-CURLY-teaching/UMich-ROB-530-public/blob/main/homework/homework-01/NA568_HW1_W22.pdf), §5: which matrices have a unique Cholesky
 factor. Compute the ones that do by hand.
-:::
+```
 
-:::{exercise} Coding
-:label: multivariate-gaussian-ex-coding-validation
-:nonumber:
-
+```{exercise} Coding
+---
+label: multivariate-gaussian-ex-coding-validation
+nonumber:
+---
 The matrices from HW 1 §1.B and §5 as test cases for the covariance check,
 plus a singular positive semidefinite matrix and one that is nonsymmetric by
 $10^{-12}$.
-:::
+```
 
 ## See also
 
@@ -103,18 +107,16 @@ $10^{-12}$.
 
 ## References
 
-- {cite:t}`murphy2022`, §3.2: the definition, the density, and the shape of
-  the contours. The main starting point.
+- {cite:t}`murphy2022`, §3.2: the definition, the density, and the shape of the
+  contours. The main starting point.
 - {cite:t}`barfoot2024`, Ch. 2: Gaussian densities in estimation notation.
-- {cite:t}`bishop2006`, §2.3: the classic treatment, including the geometry
-  of the eigendecomposition of $\Sigma$.
+- {cite:t}`bishop2006`, §2.3: the classic treatment, including the geometry of
+  the eigendecomposition of $\Sigma$.
 - {cite:t}`barshalom2001`, Ch. 1: the probability review behind the tracking
   chapters.
 - {cite:t}`petersen2012`, §8: identities, for checking results.
 - {cite:t}`trefethen1997`, Lecture 23: Cholesky as a test for positive
   definiteness.
-- Eigen, [Linear algebra and decompositions](https://eigen.tuxfamily.org/dox/group__TutorialLinearAlgebra.html):
+- Eigen,
+  [Linear algebra and decompositions](https://eigen.tuxfamily.org/dox/group__TutorialLinearAlgebra.html):
   `LLT`, `LDLT`, and `SelfAdjointEigenSolver`.
-
-[note1]: https://github.com/UMich-CURLY-teaching/UMich-ROB-530-public/blob/main/lecture-notes/01_Probability.pdf
-[hw1]: https://github.com/UMich-CURLY-teaching/UMich-ROB-530-public/blob/main/homework/homework-01/NA568_HW1_W22.pdf

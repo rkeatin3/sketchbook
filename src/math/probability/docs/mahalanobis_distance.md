@@ -1,4 +1,5 @@
 (mahalanobis-distance)=
+
 # Mahalanobis distance
 
 Distance from the mean measured in units of the covariance, the distribution it
@@ -21,8 +22,7 @@ _To prove:_
   Gaussian, including its parameter.
 - The shape of its level sets, and how they relate to the eigendecomposition of
   $\Sigma$.
-- What happens to the distance and its distribution when $\Sigma$ is
-  singular.
+- What happens to the distance and its distribution when $\Sigma$ is singular.
 - How the distribution changes when the mean or covariance used is wrong, and
   why that makes it a consistency test (NEES, NIS).
 
@@ -39,14 +39,15 @@ Questions to settle:
 
 ## Exercises
 
-:::{exercise} Coding
-:label: mahalanobis-distance-ex-coding
-:nonumber:
-
+```{exercise} Coding
+---
+label: mahalanobis-distance-ex-coding
+nonumber:
+---
 The 95% confidence ellipse of ROB 530
-[lecture note 1][note1], §5 and Figure 2: draw samples, and check that about
+[lecture note 1](https://github.com/UMich-CURLY-teaching/UMich-ROB-530-public/blob/main/lecture-notes/01_Probability.pdf), §5 and Figure 2: draw samples, and check that about
 95% fall inside the ellipse.
-:::
+```
 
 ## See also
 
@@ -57,11 +58,9 @@ The 95% confidence ellipse of ROB 530
 
 ## References
 
-- {cite:t}`murphy2022`, §3.2: Mahalanobis distance and the elliptical
-  contours of the density.
-- {cite:t}`barshalom2001`, Ch. 1: the chi-squared distribution of the
-  distance. The later chapters use it for filter consistency (NEES, NIS) and
-  validation gates.
+- {cite:t}`murphy2022`, §3.2: Mahalanobis distance and the elliptical contours
+  of the density.
+- {cite:t}`barshalom2001`, Ch. 1: the chi-squared distribution of the distance.
+  The later chapters use it for filter consistency (NEES, NIS) and validation
+  gates.
 - {cite:t}`barfoot2024`, Ch. 2: the same result in estimation notation.
-
-[note1]: https://github.com/UMich-CURLY-teaching/UMich-ROB-530-public/blob/main/lecture-notes/01_Probability.pdf

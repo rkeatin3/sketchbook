@@ -1,9 +1,10 @@
 (module-behavior)=
+
 # Behavior
 
-How a system decides what to do next: finite state machines, hierarchical
-state machines, and behavior trees, each built as a generic engine and
-compared on the same toy problem.
+How a system decides what to do next: finite state machines, hierarchical state
+machines, and behavior trees, each built as a generic engine and compared on the
+same toy problem.
 
 **Status:** not started ·
 [source](https://github.com/rkeatin3/sketchbook/tree/main/src/robotics/behavior)
@@ -11,11 +12,11 @@ compared on the same toy problem.
 ## Why it matters
 
 Every robot has a layer above estimation and control that sequences tasks,
-reacts to events, and recovers from failure. In most code that layer is a
-state machine tangled into the business logic: transitions are decided inside
-the actions, so the machine's structure exists only implicitly. This module is
-about keeping the decision structure separate and visible, and about when a
-behavior tree is the better structure.
+reacts to events, and recovers from failure. In most code that layer is a state
+machine tangled into the business logic: transitions are decided inside the
+actions, so the machine's structure exists only implicitly. This module is about
+keeping the decision structure separate and visible, and about when a behavior
+tree is the better structure.
 
 ## Prerequisites
 
@@ -29,16 +30,17 @@ See the {ref}`behavior-plan` for the steps, decisions, and open questions.
 
 1. A generic finite state machine engine, with structure, guards, actions, and
    context kept separate.
-2. A hierarchical state machine: superstates, entry and exit actions, history.
-3. A generic behavior tree: tick semantics, composites, decorators, and a
+1. A hierarchical state machine: superstates, entry and exit actions, history.
+1. A generic behavior tree: tick semantics, composites, decorators, and a
    blackboard.
-4. The same toy problem on all three, and a written comparison.
+1. The same toy problem on all three, and a written comparison.
 
 ## Articles
 
 ```{toctree}
-:maxdepth: 1
-
+---
+maxdepth: 1
+---
 docs/plan
 docs/finite_state_machine
 docs/hierarchical_state_machine

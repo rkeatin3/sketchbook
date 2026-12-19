@@ -1,7 +1,9 @@
 (module-factor-graphs)=
+
 # Factor Graphs
 
-Graphical formulation of inference over robot trajectories, and incremental smoothing in the style of iSAM2.
+Graphical formulation of inference over robot trajectories, and incremental
+smoothing in the style of iSAM2.
 
 **Status:** not started ·
 [source](https://github.com/rkeatin3/sketchbook/tree/main/src/estimation/factor_graphs)
@@ -22,7 +24,9 @@ _The planned articles, in the order they build on each other._
 ## Articles
 
 ```{toctree}
-:maxdepth: 1
+---
+maxdepth: 1
+---
 ```
 
 ## Related modules

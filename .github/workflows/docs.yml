@@ -24,6 +24,9 @@ jobs:
           python -m pip install --upgrade pip
           pip install --group docs
 
+      - name: mdformat
+        run: mdformat --check .
+
       # -W turns every warning, including broken references, into a failure.
       - name: sphinx-build
         run: sphinx-build -c docs -W --keep-going . docs/_build/html

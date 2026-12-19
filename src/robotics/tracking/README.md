@@ -1,7 +1,9 @@
 (module-tracking)=
+
 # Multi-Object Tracking
 
-Estimating the states of an unknown, time-varying number of objects: data association and track management.
+Estimating the states of an unknown, time-varying number of objects: data
+association and track management.
 
 **Status:** not started ·
 [source](https://github.com/rkeatin3/sketchbook/tree/main/src/robotics/tracking)
@@ -21,8 +23,9 @@ See {ref}`tracking-roadmap`: the goal, phases, reading, and datasets.
 ## Articles
 
 ```{toctree}
-:maxdepth: 1
-
+---
+maxdepth: 1
+---
 docs/roadmap
 ```
 

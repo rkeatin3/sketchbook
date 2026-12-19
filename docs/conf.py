@@ -40,7 +40,6 @@ extensions = [
 
 myst_enable_extensions = [
     "amsmath",  # \begin{align} ... \end{align} blocks
-    "colon_fence",  # ::: fences for directives, readable in raw Markdown
     "deflist",
     "dollarmath",  # $inline$ and $$display$$ math
 ]

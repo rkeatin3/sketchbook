@@ -10,10 +10,11 @@ Short definitions, with links to the full articles.
 %   Term
 %     One-sentence definition. See {ref}`article-label`.
 
-:::{glossary}
-:sorted:
-
+```{glossary}
+---
+sorted:
+---
 Wiki
   This site. Each concept gets one article, which links to everything it
   depends on and everything that depends on it. See {doc}`/docs/index`.
-:::
+```
