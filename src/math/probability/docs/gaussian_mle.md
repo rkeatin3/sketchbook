@@ -14,8 +14,8 @@ in {ref}`random-vector-moments`. This is the math behind `Gaussian::Fit`.
   question
 - Independent, identically distributed samples, and the likelihood of a data
   set
-- Matrix calculus: derivatives of a scalar function with respect to a vector
-  and with respect to a matrix
+- {ref}`matrix-calculus`: derivatives of a scalar function with respect to a
+  vector and with respect to a matrix
 
 ## Derivation
 
@@ -23,6 +23,8 @@ _To prove:_
 
 - The maximum-likelihood mean and covariance, from the stationary conditions.
 - The stationary point is a maximum.
+- $\Sigma$ is constrained to be symmetric positive definite. Does the
+  unconstrained optimum satisfy that, or does it need enforcing?
 - How the maximum-likelihood divisor relates to the unbiased one in
   {ref}`random-vector-moments`.
 
@@ -40,6 +42,7 @@ _To prove:_
   Gaussian, and the bias argument for $n - 1$
 - {ref}`multivariate-gaussian`: the density and its log
 - {ref}`monte-carlo-propagation`: fits a Gaussian to propagated samples
+- {ref}`matrix-calculus`: the derivatives the stationary conditions need
 
 ## References
 

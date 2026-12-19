@@ -32,6 +32,9 @@ Questions to settle:
 - Conditioning when the observed block's covariance is singular.
 - Re-checking that the conditional covariance is still symmetric positive
   semidefinite after the computation.
+- With fixed dimensions, how does the API name the partition? Is "a block of
+  consecutive components" enough, or do callers need arbitrary index sets
+  (and then, can those still be compile-time)?
 
 ## Examples
 
@@ -60,6 +63,7 @@ with `Marginal` and `Condition`.
   and likelihood densities
 - {doc}`Filtering </src/estimation/filtering/README>`: the update step is
   conditioning on a measurement
+- {ref}`expectation`: conditional and marginal variance for any distribution
 
 ## References
 

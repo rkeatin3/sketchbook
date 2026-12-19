@@ -46,8 +46,7 @@ Copy the block in `docs/conventions/article-template.md`, then:
 
 - The module hub's toctree (`src/<area>/<module>/README.md`), or
   `docs/concepts/index.md`.
-- The module plan: the article table, the proofs table, and the work chunk it
-  belongs to.
+- The module plan: the article table and the work chunk it belongs to.
 - "See also" links back from the related articles.
 - `PROGRESS.md`: the module's article count.
 

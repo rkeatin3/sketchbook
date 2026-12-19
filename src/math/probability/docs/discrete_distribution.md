@@ -75,6 +75,7 @@ that the table isn't the outer product of its marginals.
 ## See also
 
 - {ref}`bayes-rule`: inverting a conditional with these operations
+- {ref}`expectation`: expectations and variances over these tables
 - {ref}`bayes-filter`: a belief over a grid, updated with these operations
 - {ref}`correlation`: independence vs. uncorrelatedness for real-valued
   variables

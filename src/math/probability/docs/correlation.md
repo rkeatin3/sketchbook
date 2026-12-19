@@ -63,10 +63,9 @@ correlation is near zero while the samples are clearly dependent.
 
 ## See also
 
-- {ref}`random-vector-moments`: the covariance this normalizes
+- {ref}`random-vector-moments`: the covariance this normalizes, and why the
+  correlation matrix inherits positive semidefiniteness
 - {ref}`multivariate-gaussian`: where uncorrelated does imply independent
-- {ref}`covariance-validation`: the correlation matrix inherits positive
-  semidefiniteness
 
 ## References
 

@@ -30,22 +30,25 @@ them.
 docs/plan
 docs/discrete_distribution
 docs/bayes_rule
+docs/expectation
 docs/random_vector_moments
 docs/correlation
-docs/streaming_moments
-docs/covariance_validation
 docs/multivariate_gaussian
-docs/gaussian_mle
-docs/affine_transform
 docs/sampling
+docs/affine_transform
+docs/gaussian_mle
 docs/mahalanobis_distance
 docs/marginal_conditional
 docs/gaussian_product
 docs/monte_carlo_propagation
+docs/streaming_moments
 ```
 
-Background in {doc}`/docs/concepts/index`: {ref}`characteristic-function`,
-{ref}`cholesky-factorization`, {ref}`chi-squared-distribution`.
+{ref}`streaming-moments` is deferred.
+
+Background in {doc}`/docs/concepts/index`: {ref}`cholesky-factorization`,
+{ref}`eigendecomposition`, {ref}`matrix-calculus`,
+{ref}`chi-squared-distribution`, {ref}`characteristic-function`.
 
 ## Related modules
 
