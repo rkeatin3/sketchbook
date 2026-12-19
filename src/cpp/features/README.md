@@ -10,9 +10,9 @@ this repository uses it.
 ## How this module works
 
 Each feature gets an article, `docs/<feature>.md`, from the
-{doc}`C++ article template </docs/conventions/cpp-article-template>`, and an
-experiment, `<feature>_test.cpp`: small tests and `static_assert`s that pin
-down how the feature behaves. The experiments are for learning the rules. Real
+{doc}`C++ article template </docs/conventions/cpp-article-template>`, and
+examples, `<feature>_test.cpp`: small tests and `static_assert`s that pin
+down how the feature behaves. The examples are for learning the rules. Real
 use belongs in the other modules, linked from the "Used in" column.
 
 ## Inventory

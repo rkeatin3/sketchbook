@@ -12,8 +12,8 @@ reading older code.
 ## How this module works
 
 Each idiom gets an article, `docs/<idiom>.md`, from the
-{doc}`C++ article template </docs/conventions/cpp-article-template>`, and an
-experiment, `<idiom>_test.cpp`. Larger designs, like CRTP, type erasure, and
+{doc}`C++ article template </docs/conventions/cpp-article-template>`, and
+examples, `<idiom>_test.cpp`. Larger designs, like CRTP, type erasure, and
 policy-based design, are in {ref}`module-patterns` instead.
 
 ## Inventory

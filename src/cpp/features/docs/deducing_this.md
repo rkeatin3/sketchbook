@@ -29,7 +29,7 @@ _To work out:_
 
 ## Rules
 
-_To work out, each with a check in the experiment:_
+_To work out, each with a check in the examples:_
 
 - What `Self` deduces to for a non-`const` lvalue, a `const` lvalue, an
   rvalue, and an object of a derived class.
@@ -42,9 +42,10 @@ _To work out, each with a check in the experiment:_
 - When taking `self` by value is useful, and what it costs.
 - What `std::forward_like` does, and why it goes naturally with this feature.
 
-## Before and after
+## Examples
 
-_Embed the experiment's before-and-after regions here once written._
+_Embed the examples here once written, each overload set next to the
+explicit-object form that replaces it._
 
 ## Pitfalls
 
@@ -55,22 +56,47 @@ modules, and the {ref}`module-patterns` area's CRTP examples._
 
 ## Exercises
 
-% TODO: convert to titled {exercise} blocks, as in
-% docs/conventions/article-template.md, once sphinx-exercise is enabled in
-% docs/conf.py.
+:::{exercise} Coding: one accessor
+:label: deducing-this-ex-accessor
+:nonumber:
 
-1. _Coding:_ Write a class with `const`, non-`const`, and rvalue overloads of
-   an accessor, then collapse them into one function with an explicit object
-   parameter. Check with `static_assert` and `std::is_same_v` that each value
-   category gets the same reference type as before.
-2. _Coding:_ Write a recursive lambda, such as a depth-first walk over a small
-   tree, using an explicit object parameter.
-3. _Coding:_ Write a mixin both ways, as a CRTP base and with deducing
-   `this`, and compare what each derived class has to write.
-4. _Coding:_ Write a chainable setter (`builder.with_x(1).with_y(2)`) that
-   moves out of a temporary builder and copies an lvalue one.
-5. Find a place in the repository where this feature would remove
-   duplication, and fill in "Where it's used" once it's applied.
+Write a class with `const`, non-`const`, and rvalue overloads of an accessor,
+then collapse them into one function with an explicit object parameter. Check
+with `static_assert` and `std::is_same_v` that each value category gets the
+same reference type as before.
+:::
+
+:::{exercise} Coding: recursive lambda
+:label: deducing-this-ex-recursive-lambda
+:nonumber:
+
+Write a recursive lambda, such as a depth-first walk over a small tree, using
+an explicit object parameter.
+:::
+
+:::{exercise} Coding: mixin
+:label: deducing-this-ex-mixin
+:nonumber:
+
+Write a mixin both ways, as a CRTP base and with deducing `this`, and compare
+what each derived class has to write.
+:::
+
+:::{exercise} Coding: chainable setter
+:label: deducing-this-ex-builder
+:nonumber:
+
+Write a chainable setter (`builder.with_x(1).with_y(2)`) that moves out of a
+temporary builder and copies an lvalue one.
+:::
+
+:::{exercise} In the repository
+:label: deducing-this-ex-apply
+:nonumber:
+
+Find a place in the repository where this feature would remove duplication,
+and fill in "Where it's used" once it's applied.
+:::
 
 ## See also
 

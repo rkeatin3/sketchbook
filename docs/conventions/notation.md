@@ -18,11 +18,14 @@ text uses different notation, the article notes it.
 
 ## Frames and transforms
 
-${}^{A}T_{B}$ maps coordinates expressed in frame $B$ into frame $A$:
+$T^{A}_{B}$ maps coordinates expressed in frame $B$ into frame $A$:
 
 $$
-{}^{A}p = {}^{A}T_{B}\, {}^{B}p, \qquad {}^{A}T_{C} = {}^{A}T_{B}\, {}^{B}T_{C}
+p^{A} = T^{A}_{B}\, p^{B}, \qquad T^{A}_{C} = T^{A}_{B}\, T^{B}_{C}
 $$
+
+The superscript names the frame, so a transpose or inverse goes outside a
+pair of braces: $(p^{A})^\top$, $(T^{A}_{B})^{-1} = T^{B}_{A}$.
 
 In code the same transform is `t_a_b`, so composition reads
 `t_a_c = t_a_b * t_b_c`.
