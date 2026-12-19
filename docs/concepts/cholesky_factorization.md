@@ -40,7 +40,7 @@ factor. Compute the ones that do by hand.
 - {ref}`multivariate-gaussian`: the log-determinant and quadratic form via
   the factor
 - {ref}`mahalanobis-distance`: a triangular solve instead of an inverse
-- {ref}`covariance-validation`: the factorization as a test that a matrix is
+- {ref}`multivariate-gaussian`: the factorization as a test that a matrix is
   a valid covariance
 
 ## References

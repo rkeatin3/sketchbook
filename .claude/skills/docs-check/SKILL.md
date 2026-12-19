@@ -30,7 +30,7 @@ whole wiki.
 - **Template conformance:** sections in the template's order, none missing
   without reason, "See also" and "References" present.
 - **Hubs and plans:** every article is in its hub's toctree; the module's
-  plan (article table, proofs table, work chunks, API status) matches the
+  plan (article table, work chunks, API status) matches the
   articles and the code.
 - **Docs vs. code:** an article's Implementation section, embedded
   `literalinclude` markers, and named equations still match the code; API

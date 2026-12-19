@@ -6,6 +6,12 @@ summaries of separate data sets without the raw samples. Sensor statistics,
 NEES averages over Monte Carlo runs, and parallel reductions all need one or
 both.
 
+:::{note}
+Deferred. `Fit` makes two passes over the samples, the mean first and then
+the deviations from it. This article is for when one-pass or merged
+estimates are needed.
+:::
+
 ## Intuition
 
 ## Prerequisites

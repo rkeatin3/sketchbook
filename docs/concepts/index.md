@@ -14,4 +14,6 @@ nothing that links to it breaks.
 characteristic_function
 cholesky_factorization
 chi_squared_distribution
+eigendecomposition
+matrix_calculus
 ```

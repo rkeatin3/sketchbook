@@ -18,8 +18,9 @@ _To prove:_
 
 - The mean and covariance of $Fx + b$ (proved in
   {ref}`random-vector-moments`; cite it here).
-- Closure: $Fx + b$ is Gaussian, for any $F$, square or not. Uses
-  {ref}`characteristic-function`.
+- Closure: $Fx + b$ is Gaussian, for any $F$, square or not. How hard this
+  is depends on the definition chosen in {ref}`multivariate-gaussian`;
+  {ref}`characteristic-function` is one route.
 - Corollary: the sum of independent Gaussian random variables is Gaussian, and
   its parameters.
 - The rank of the result's covariance, for example when $F$ has more rows

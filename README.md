@@ -5,7 +5,7 @@
 [![Docs](https://github.com/rkeatin3/sketchbook/actions/workflows/docs.yml/badge.svg)](https://rkeatin3.github.io/sketchbook/)
 [![codecov](https://codecov.io/gh/rkeatin3/sketchbook/branch/main/graph/badge.svg)](https://codecov.io/gh/rkeatin3/sketchbook)
 
-A personal sketchbook for robotics and software. On the robotics side, my
+This is a personal sketchbook for robotics and software. On the robotics side, my
 first focus is estimation and tracking. On the software side, I plan to
 explore common design patterns and utilities, and to get up to speed with
 modern C++. I'm also using it to experiment with AI in my learning and
@@ -13,12 +13,11 @@ development workflow.
 
 With learning as the main goal, the priorities are:
 
-- Concepts and algorithms are derived and explored before they are
-  implemented.
-- Build from scratch by default. Third-party libraries come in only when
+- Concepts and algorithms are derived and explored before they are turned into code.
+- For most things, my goal will be to implement them from scratch. Third-party libraries come in only when
   writing the thing myself would be prohibitive or beside the point (e.g.
   Eigen for linear algebra), or when a toy implementation wouldn't be enough.
-- Readability trumps performance.
+- Readability is a priority over performance.
 - Examples show the math and the code in practical use, with visualizations
   wherever possible.
 - The [documentation](https://rkeatin3.github.io/sketchbook/) is a reference

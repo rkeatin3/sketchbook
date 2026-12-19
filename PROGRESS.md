@@ -17,7 +17,7 @@ What is done and what is next. Updated as work lands.
 
 | Module | Articles | Implementation | Tests | Examples |
 |---|---|---|---|---|
-| probability | plan; 14 + 3 concept articles scaffolded | — | — | — |
+| probability | plan; 14 + 5 concept articles scaffolded (streaming moments deferred) | — | — | — |
 | lie_groups  | — | — | — | — |
 
 ## Estimation
@@ -47,7 +47,7 @@ Feature and idiom inventories in `src/cpp/`, checked by every review.
 `//src/cpp/features:support_test` checks the features available on both
 toolchains.
 
-| Module | Articles | Experiments |
+| Module | Articles | Examples |
 |---|---|---|
 | features | 1 scaffolded (deducing `this`) | — |
 | idioms   | — | — |
@@ -62,11 +62,28 @@ In `.claude/skills/`: `review` (criteria shared with the CI review),
 `docs-check`, `hint`, `scaffold-article`, `course-map`, and `flashcards`
 (with `tools/flashcards.py` for the Anki package).
 
-## Next up
+## Queue
+
+Work to pull from, kept varied so there is always both math and coding to pick
+up. Each item is a branch and a PR. "Math" means derivations and proofs,
+"Code" means implementation, and most items have some of both; the API and
+code can come before the derivation.
+
+| Item | Area | Kind | Where | Status |
+|---|---|---|---|---|
+| Discrete distributions and Bayes' rule | Probability | Math + code | [probability plan](src/math/probability/docs/plan.md), chunk 1 | Queued |
+| The Gaussian density and sampling: derivations behind the code already written | Probability | Math | [probability plan](src/math/probability/docs/plan.md), chunks 4–5 | Queued |
+| Ring buffer | Containers | Code | [containers](src/utilities/containers/README.md) | Queued |
+| Thread pool | Concurrency | Code | [concurrency](src/utilities/concurrency/README.md) | Queued |
+| State | Patterns | Code | [patterns](src/patterns/README.md) | Queued |
+| CRTP | Patterns | Code | [patterns](src/patterns/README.md) | Queued |
+| Concepts and `requires` clauses | Modern C++ | Code | [features](src/cpp/features/README.md) | Queued |
+| Ranges and views | Modern C++ | Code | [features](src/cpp/features/README.md) | Queued |
+
+Later:
 
 1. Tracking phase 0: foundations and the 2D simulator (see the
    [tracking roadmap](src/robotics/tracking/docs/roadmap.md)).
 2. Seed the papers reading queue.
-3. Modern C++ upkeep: convert the C++ articles' Exercises to `{exercise}`
-   blocks once sphinx-exercise is enabled; recheck the feature inventory's
-   toolchain gaps on compiler upgrades, and assess the C++26 rows.
+3. Modern C++ upkeep: recheck the feature inventory's toolchain gaps on
+   compiler upgrades, and assess the C++26 rows.

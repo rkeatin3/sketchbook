@@ -5,12 +5,9 @@ the {doc}`article template <article-template>`, with sections that fit a
 language topic in place of the derivation. The writing rules there apply here
 too.
 
-% TODO: write Exercises as titled {exercise} blocks, matching the main
-% article template, once sphinx-exercise is enabled in docs/conf.py.
-
 Copy the block below to start a new article. It goes in
 `src/cpp/features/docs/<topic>.md` or `src/cpp/idioms/docs/<topic>.md`, and
-its experiment in `<topic>_test.cpp` beside the module's `BUILD.bazel`.
+its examples in `<topic>_test.cpp` beside the module's `BUILD.bazel`.
 
 ````markdown
 (topic-label)=
@@ -23,7 +20,8 @@ One or two sentences: what this is and what problem it solves.
 
 ## Motivation
 
-The problem, and how it was solved before: the old idiom and what it cost.
+The problem it solves. If it replaces an older form, what that form was and
+what it cost.
 
 ## Prerequisites
 
@@ -33,11 +31,12 @@ Links to the articles this one builds on: {ref}`other-label`.
 
 How it works: what the compiler deduces or generates, what is allowed and
 what isn't, and how it interacts with other features. Each rule worth
-remembering gets a check in the experiment.
+remembering gets a check in the examples.
 
-## Before and after
+## Examples
 
-The old form next to the new one, embedded from the experiment:
+Short uses of it, embedded from the examples file. Where it replaces an older
+form, show the two side by side.
 
 ```{literalinclude} ../topic_test.cpp
 :language: cpp
@@ -56,7 +55,12 @@ cell of the module's inventory.
 
 ## Exercises
 
-1. _Coding:_ Experiments to write, in the experiment file.
+:::{exercise} Coding
+:label: topic-label-ex-short-name
+:nonumber:
+
+Code to write in the examples file, as in the main template's Exercises.
+:::
 
 ## See also
 
@@ -68,5 +72,5 @@ The proposal, the cppreference page, and a good explanatory article.
 ````
 
 The opening line names the standard, the proposal, and where the feature
-works today, matching the module's inventory. Idioms leave out what doesn't
-apply (an idiom has no proposal).
+works today, matching the module's inventory. Leave out what doesn't apply:
+an idiom has no proposal, and not every topic replaces an older form.

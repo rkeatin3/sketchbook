@@ -3,8 +3,8 @@
 
 The language itself as a subject: what each newer feature is for, the idioms
 experienced C++ programmers reach for, and which older idioms the newer
-standards replace. Each topic gets a short article and a small, tested
-experiment, and links to the places in this repository that use it, since
+standards replace. Each topic gets a short article and small, tested
+examples, and links to the places in this repository that use it, since
 seeing a feature in real code is what makes it stick.
 
 - {ref}`module-cpp-features`: language and library features, by standard

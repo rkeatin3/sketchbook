@@ -1,16 +1,18 @@
 (random-vector-moments)=
 # Mean and covariance of random vectors
 
-The expectation of a random vector or matrix, the covariance matrix and its
-equivalent forms, and how to estimate both from samples accurately. Nothing
-here assumes a Gaussian.
+The expectation of a random vector or matrix, the covariance matrix, which
+matrices can be covariances, and how to estimate both moments from samples
+accurately. Nothing here assumes a Gaussian.
 
 ## Intuition
 
 ## Prerequisites
 
-- Expectation of a scalar random variable, and its linearity
+- {ref}`expectation`
 - Linear algebra: transposes and outer products
+- {ref}`eigendecomposition`, for the equivalent tests of positive
+  semidefiniteness
 
 ## Derivation
 
@@ -25,10 +27,26 @@ _To prove:_
   {ref}`gaussian-affine-transform` relies on this.
 - Which divisor makes the sample covariance unbiased, for independent,
   identically distributed samples.
+- Every covariance matrix is symmetric positive semidefinite.
+- Conversely, every symmetric positive semidefinite matrix is the covariance
+  of some random vector.
+- For a symmetric matrix, these are equivalent: positive semidefinite, all
+  eigenvalues nonnegative, all principal minors nonnegative. Why checking only
+  the *leading* principal minors works for positive definite but not for
+  semidefinite matrices.
+- The $2 \times 2$ case as conditions on the diagonal and the determinant.
 
 ## Numerical considerations
 
 ## Implementation
+
+Questions to settle:
+
+- The covariance identity suggests computing the covariance in one pass, from
+  running sums of $x$ and $x x^\top$. When does that lose precision, and why
+  doesn't computing the mean first and then the deviations?
+- What should `Fit` divide by, and why do texts disagree (see
+  {ref}`gaussian-mle`)?
 
 ## Examples
 
@@ -43,7 +61,17 @@ continuous random variables, from the definition in terms of the joint
 density, without assuming independence.
 :::
 
+:::{exercise} HW 1 §1.B
+:label: random-vector-moments-ex-hw1-1b
+:nonumber:
+
+ROB 530 [Homework 1][hw1], §1.B: which of five matrices are valid
+covariances, and why the others aren't.
+:::
+
 ## See also
+
+- {ref}`expectation`: the scalar rules these build on
 
 - {ref}`multivariate-gaussian`: a distribution fully described by these two
   moments
@@ -53,7 +81,7 @@ density, without assuming independence.
   and a different answer to the $n$ vs. $n - 1$ question
 - {ref}`gaussian-sampling`: sample statistics are how a sampler is validated
 - {ref}`streaming-moments`: the same estimates one sample at a time, and
-  merged across data sets
+  merged across data sets (deferred)
 - {ref}`correlation`: the covariance normalized to a scale-free measure
 
 ## References

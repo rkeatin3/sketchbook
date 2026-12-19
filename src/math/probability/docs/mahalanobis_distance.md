@@ -11,6 +11,7 @@ covariance ellipses.
 
 - {ref}`multivariate-gaussian`
 - {ref}`chi-squared-distribution`
+- {ref}`eigendecomposition`, for the shape of the level sets
 
 ## Derivation
 
@@ -52,6 +53,7 @@ The 95% confidence ellipse of ROB 530
 - {ref}`cholesky-factorization`: a triangular solve instead of an inverse
 - {ref}`multivariate-gaussian`: the same quadratic form appears in the density
 - {ref}`gaussian-sampling`: the distance distribution validates a sampler
+- {ref}`eigendecomposition`: the axes of the covariance ellipses
 
 ## References
 

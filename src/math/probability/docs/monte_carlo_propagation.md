@@ -27,6 +27,14 @@ _To prove:_
 
 ## Implementation
 
+Questions to settle:
+
+- How many samples does it take for the fitted mean and covariance to settle,
+  and how would a test decide that?
+- Polar to Cartesian (the "banana") is the running example. It becomes the
+  reference that linearization and the unscented transform are tested against
+  in phase 3, so what does it need to expose for that?
+
 ## Examples
 
 ## Exercises
@@ -34,7 +42,7 @@ _To prove:_
 ## See also
 
 - {ref}`gaussian-mle`: the fit applied to the propagated samples
-- {ref}`streaming-moments`: fitting in one pass over the samples
+- {ref}`streaming-moments`: fitting in one pass over the samples (deferred)
 - {doc}`Filtering </src/estimation/filtering/README>`: the EKF and UKF
   approximate this same propagation
 
